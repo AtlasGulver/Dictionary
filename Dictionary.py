@@ -1,20 +1,19 @@
-sozluk = {}
+dictionary = {}
 
-kelime = input("Tükçe kelimeyi gir")
-almanca = input("Almanca kelimeyi gir")
-sozluk[kelime] = almanca
+word = input("Enter the Turkish word: ")
+german = input("Enter the German word: ")
+dictionary[word] = german
 
-kelime = input("Tükçe kelimeyi gir")
-almanca = input("Almanca kelimeyi gir")
-sozluk[kelime] = almanca
+word = input("Enter the Turkish word: ")
+german = input("Enter the German word: ")
+dictionary[word] = german
 
-kelime = input("Tükçe kelimeyi gir")
-almanca = input("Almanca kelimeyi gir")
-sozluk[kelime] = almanca
+word = input("Enter the Turkish word: ")
+german = input("Enter the German word: ")
+dictionary[word] = german
 
-kelime = input("Tükçe kelimeyi gir")
-almanca = input("Almanca kelimeyi gir")
-sozluk[kelime] = almanca
+word = input("Enter the Turkish word: ")
+german = input("Enter the German word: ")
+dictionary[word] = german
 
-
-print(sozluk)
+print(dictionary)
